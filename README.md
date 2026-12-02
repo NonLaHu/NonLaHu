@@ -81,7 +81,7 @@ A local-first, zero-dependency browser audio visualizer and soundwave video gene
 ## `tech_stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,flutter,dart,react,linux,windows,docker,kubernetes,mongodb,redis,postgres,python,go,ts,git,bash,nix" alt="Technology Stack" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,flutter,dart,react,linux,windows,docker,kubernetes,mongodb,redis,postgres,python,go,ts,git,bash" alt="Technology Stack" />
 </p>
 
 | Domain | Technologies |
@@ -89,7 +89,7 @@ A local-first, zero-dependency browser audio visualizer and soundwave video gene
 | **Backend** | **Fastify** · **FastAPI** · Node.js · Python · Go · Java (Spring Boot) · PHP · C |
 | **Frontend** | **Flutter** · **Dart** · **React** · Next.js · Three.js · Vite · TypeScript · JavaScript |
 | **Databases** | **MongoDB** · **Redis** · **PostgreSQL** · MySQL / MariaDB |
-| **DevOps & Infrastructure** | **Docker** · **Kubernetes** · Git · Bash · Nix |
+| **DevOps & Infrastructure** | **Docker** · **Kubernetes** · Git · Bash  |
 | **Operating Systems** | **Linux** *(Primary — Arch Linux, NixOS)* · **Windows** |
 | **Security & AI / CV** | Nmap · Wireshark · Hydra · Aircrack-ng · DVWA · CTF · PyTorch · TensorFlow · OpenCV · MediaPipe |
 
