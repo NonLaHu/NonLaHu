@@ -90,7 +90,7 @@ A local-first, zero-dependency browser audio visualizer and soundwave video gene
 | **Frontend** | **Flutter** · **Dart** · **React** · Next.js · Three.js · Vite · TypeScript · JavaScript |
 | **Databases** | **MongoDB** · **Redis** · **PostgreSQL** · MySQL / MariaDB |
 | **DevOps & Infrastructure** | **Docker** · **Kubernetes** · Git · Bash  |
-| **Operating Systems** | **Linux** *(Primary — Arch Linux, NixOS)* · **Windows** |
+| **Operating Systems** | **Linux** *(Primary — Arch Linux)* · **Windows** |
 | **Security & AI / CV** | Nmap · Wireshark · Hydra · Aircrack-ng · DVWA · CTF · PyTorch · TensorFlow · OpenCV · MediaPipe |
 
 ---
