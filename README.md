@@ -43,7 +43,7 @@ An open-source anime streaming and offline downloading application built entirel
 
 
 ### 2. [`Digital Studio`](https://github.com/NonLaHu/clayPotThreeDemo)
-`Three.js` · `MediaPipe Tasks Vision` · `WebGL` · `Vite` · `Docker`
+`Three.js` · `MediaPipe Tasks Vision` · `WebGL` · `Vite` · `Docker` · `MIT License`
 
 An interactive 3D pottery and digital craft studio built with **Three.js** and **MediaPipe** 21-point hand landmark tracking, containerized with Docker and Nginx.
 
